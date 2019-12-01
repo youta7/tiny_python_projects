@@ -43,7 +43,6 @@ def main():
     print(args.text.translate(str.maketrans(jumper)))
 
 
-
 # --------------------------------------------------
 if __name__ == '__main__':
     main()

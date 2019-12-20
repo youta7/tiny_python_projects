@@ -37,12 +37,9 @@ def main():
     """Make a jazz noise here"""
 
     args = get_args()
-    text = args.text
     vowel = args.vowel
-
-    # Method 3: str.translate
     trans = str.maketrans('aeiouAEIOU', vowel * 5 + vowel.upper() * 5)
-    text = text.translate(trans)
+    text = args.text.translate(trans)
 
     print(text)
 

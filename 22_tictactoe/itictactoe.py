@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Interactive Tic-Tac-Toe"""
+""" Interactive Tic-Tac-Toe using NamedTuple """
 
 from typing import List, NamedTuple, Optional
 
